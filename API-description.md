@@ -153,7 +153,7 @@ If all the user needs is notification via email when product price drops below t
 
 ---
 
-AI Has not been used for this derivable at all.
+AI Has not been used for this deliverable at all.
 
 ---
 
