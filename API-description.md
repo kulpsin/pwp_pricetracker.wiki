@@ -109,9 +109,13 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+A client application can provide an easy way to add, view, modify and delete tracked products and alerts for the user. These operations are implemented to the Web API so the client implementation is straightforward. The application can also provide convenient price history tables and diagrams for tracked products. The Web API provides both product-level and source-level price history endpoints which can be utilized.
 
+It is also possible to create a service which utilizes only the public routes which do not require an user account and this service could fetch lists of tracked products, their price history and generate interesting statistical views based on those.
 
+The Web API also provides a set of restricted routes for posting the latest price information which are not available for default users. These routes are used by approved workers, which will periodically scrape the products with active tracking set.
+
+---
 
 ## Related work
 <details>
