@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+Price tracker API offers functionalities for users to track price changes of products on 3rd party web stores. An registrated user can add an URL to be tracked and a separate worker will fetch these URLs periodically and enables price history information to be available via API. Price history information is publicly available, but adding new URLs and email alerts requires a registration. The API supports grouping multiple URLs to a Product resource, which allows the system to evaluate multiple price sources for the product.
 
 ---
 
@@ -147,8 +147,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
+||||
+
