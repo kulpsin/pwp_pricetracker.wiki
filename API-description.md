@@ -89,7 +89,9 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+The API permits users to start product price tracking. The price tracker contains lists of users, trackable products and customizable alerts. A user has a profile, basic information and at minimum an email address. A product is user specific, and contains a list of sources to be tracked, and expiration date. Users can create a new product, modify existing product owned by them and make a copy of existing product not owned by them. An alert is product-specific and contains a product price threshold for the alert to be sent. Users can set an alert with specific price threshold and disable existing alert. A source contains the external URL of the trackable source and a list of timestamped price events. Users can add/remove sources to/from their products. Timestamped price events are aggregated to price history information and users can view this information.
+
+![Concept diagram](images/Concept_diagram.drawio.svg)
 
 ---
 
