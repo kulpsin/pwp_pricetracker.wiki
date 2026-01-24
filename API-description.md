@@ -135,9 +135,17 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
+### Price2Spy
 
+[Price2Spy](https://www.price2spy.com/api/documentation/api-reference-guide.html) REST API ([swagger documentation](https://api.price2spy.com/rest/swagger-ui.html)) resembles the functionality of the Price Tracker. Users can create suppliers, brands, products and urls and configure how often the prices are checked, target price, priority and more. The API can be used to get all the resources and pricing data related to them. The service is aimed for monitoring e-commerce competitors and setting alerts and dynamic pricing based on market changes.
 
-:pencil2: *Write your text here*
+The API utilizes CRUD methodology by prefixing endpoints with words "delete", "get", "insert" and "update" (exception: automatch-url endpoints). The used HTTP methods are not consistent with this: some read operations are implemented using POST request with body containing the parameters, instead of utilizing path or query parameters with a GET request. For example, `POST /get-urls` requires JSON body with `id`, `idMode` and `searchMode` parameters. Also `/update-product` and `/update-url` endpoints are using POST request instead of PUT/PATCH.
+
+The [API Reference Guide](https://www.price2spy.com/api/documentation/api-reference-guide.html) presents an usage scenario where external client uses `POST /insert-product` and `POST /insert-url` endpoints to trigger the monitoring of the price changes. The client can then use `POST /get-current-pricing-data` endpoint to fetch up-to-date pricing information. It is recommended to store the relevant values from the responses on the cliend-side and run the `POST /get-current-pricing-data` periodically in order to limit the traffic between application and the Web API. The API has hard 4 request per second rate limit. The Product's have targetPrice and costPrice attributes, but it is unclear if the user can configure some automation trigger with these or if they need to implement it on client-side.
+
+### Finnish non-API alternatives
+
+If all the user needs is notification via email when product price drops below threshold, [hinta.fi](https://hinta.fi) offers "Hintahälytys" feature and [hintaopas.fi](https://hintaopas.fi/) offers "Hintavahti".
 
 ---
 
@@ -145,7 +153,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+AI Has not been used for this derivable at all.
 
 ---
 
@@ -153,9 +161,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
-||||
+| Overview | Olli Puhakka | 0.6 h |
+| Main concepts | Olli Puhakka | 1.5 h |
+| API Consumers | Olli Puhakka | 0.5 h |
+| Related Work: Price2Spy + non-API | Olli Puhakka | 1.7 h |
 ||||
 
