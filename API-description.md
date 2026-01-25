@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-Price tracker API offers functionalities for users to track price changes of products on 3rd party web stores. An registrated user can add an URL to be tracked and a separate worker will fetch these URLs periodically and enables price history information to be available via API. Price history information is publicly available, but adding new URLs and email alerts requires a registration. The API supports grouping multiple URLs to a Product resource, which allows the system to evaluate multiple price sources for the product.
+The Universal Price Tracker API offers functionalities for users to track price changes of products on 3rd party web stores. A registrated user can add an URL to be tracked and a separate worker will fetch these URLs periodically and enable price history information to be available via API. Price history information is publicly available, but adding new URLs and email alerts requires a registration. The API supports grouping multiple URLs to a Product resource, which allows the system to evaluate multiple price sources for the product.
 
 ---
 
@@ -89,7 +89,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-The API permits users to start product price tracking. The price tracker contains lists of users, trackable products and customizable alerts. A user has a profile, basic information and at minimum an email address. A product is user specific, and contains a list of sources to be tracked, and expiration date. Users can create a new product, modify existing product owned by them and make a copy of existing product not owned by them. An alert is product-specific and contains a product price threshold for the alert to be sent. Users can set an alert with specific price threshold and disable existing alert. A source contains the external URL of the trackable source and a list of timestamped price events. Users can add/remove sources to/from their products. Timestamped price events are aggregated to price history information and users can view this information.
+The API permits users to start product price tracking. The price tracker contains lists of users, trackable products and customizable alerts. A user has a profile, basic information and at minimum an email address. A product is user specific, and contains a list of sources to be tracked, and expiration date. Users can create a new product, modify existing products owned by them, and make a copy of an existing product not owned by them. An alert is product-specific and contains a product price threshold for the alert to be sent. Users can set an alert with a specific price threshold and disable existing alerts. A source contains the external URL of the trackable source and a list of timestamped price events. Users can add/remove sources to/from their products. Timestamped price events are aggregated to price history information and users can view this information.
 
 ![Concept diagram](images/Concept_diagram.drawio.svg)
 
@@ -109,9 +109,9 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-A client application can provide an easy way to add, view, modify and delete tracked products and alerts for the user. These operations are implemented to the Web API so the client implementation is straightforward. The application can also provide convenient price history tables and diagrams for tracked products. The Web API provides both product-level and source-level price history endpoints which can be utilized.
+A client application can provide an easy way to add, view, modify and delete tracked products and alerts for the user. These operations are implemented in the Web API so the client implementation is straightforward. The application can also provide convenient price history tables and diagrams for tracked products. The Web API provides both product-level and source-level price history endpoints which can be utilized.
 
-It is also possible to create a service which utilizes only the public routes which do not require an user account and this service could fetch lists of tracked products, their price history and generate interesting statistical views based on those.
+It is also possible to create a service which utilizes only the public routes which do not require a user account. This service could fetch lists of tracked products, their price history and generate interesting statistical views based on those.
 
 The Web API also provides a set of restricted routes for posting the latest price information which are not available for default users. These routes are used by approved workers, which will periodically scrape the products with active tracking set.
 
@@ -137,15 +137,15 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ### Price2Spy
 
-[Price2Spy](https://www.price2spy.com/api/documentation/api-reference-guide.html) REST API ([swagger documentation](https://api.price2spy.com/rest/swagger-ui.html)) resembles the functionality of the Price Tracker. Users can create suppliers, brands, products and urls and configure how often the prices are checked, target price, priority and more. The API can be used to get all the resources and pricing data related to them. The service is aimed for monitoring e-commerce competitors and setting alerts and dynamic pricing based on market changes.
+[Price2Spy](https://www.price2spy.com/api/documentation/api-reference-guide.html) REST API ([swagger documentation](https://api.price2spy.com/rest/swagger-ui.html)) resembles the functionality of the Universal Price Tracker. Users can create suppliers, brands, products and urls and configure the price check interval, target price, priority and more. The API can be used to get all the resources and pricing data related to them. The service is aimed for monitoring e-commerce competitors and setting alerts and dynamic pricing based on market changes.
 
-The API utilizes CRUD methodology by prefixing endpoints with words "delete", "get", "insert" and "update" (exception: automatch-url endpoints). The used HTTP methods are not consistent with this: some read operations are implemented using POST request with body containing the parameters, instead of utilizing path or query parameters with a GET request. For example, `POST /get-urls` requires JSON body with `id`, `idMode` and `searchMode` parameters. Also `/update-product` and `/update-url` endpoints are using POST request instead of PUT/PATCH.
+The API utilizes CRUD methodology by prefixing endpoints with words "delete", "get", "insert" and "update" (exception: automatch-url endpoints). The used HTTP methods are not consistent with this: some read operations are implemented using POST request with body containing the parameters, instead of utilizing path or query parameters with a GET request. For example, `POST /get-urls` requires JSON body with `id`, `idMode` and `searchMode` parameters. Also `/update-product` and `/update-url` endpoints use POST request instead of PUT/PATCH.
 
-The [API Reference Guide](https://www.price2spy.com/api/documentation/api-reference-guide.html) presents an usage scenario where external client uses `POST /insert-product` and `POST /insert-url` endpoints to trigger the monitoring of the price changes. The client can then use `POST /get-current-pricing-data` endpoint to fetch up-to-date pricing information. It is recommended to store the relevant values from the responses on the cliend-side and run the `POST /get-current-pricing-data` periodically in order to limit the traffic between application and the Web API. The API has hard 4 request per second rate limit. The Product's have targetPrice and costPrice attributes, but it is unclear if the user can configure some automation trigger with these or if they need to implement it on client-side.
+The [API Reference Guide](https://www.price2spy.com/api/documentation/api-reference-guide.html) presents n usage scenario where external client uses `POST /insert-product` and `POST /insert-url` endpoints to trigger the monitoring of the price changes. The client can then use `POST /get-current-pricing-data` endpoint to fetch up-to-date pricing information. It is recommended to store the relevant values from the responses on the client-side and run the `POST /get-current-pricing-data` periodically in order to limit the traffic between application and the Web API. The API has a hard 4 request per second rate limit. The Product's have targetPrice and costPrice attributes, but it is unclear if the user can configure some automation trigger with these or if they need to implement it on the client-side.
 
 ### Finnish non-API alternatives
 
-If all the user needs is notification via email when product price drops below threshold, [hinta.fi](https://hinta.fi) offers "Hintahälytys" feature and [hintaopas.fi](https://hintaopas.fi/) offers "Hintavahti".
+If all the user needs is a notification via email when a product's price drops below a threshold, [hinta.fi](https://hinta.fi) offers "Hintahälytys" feature and [hintaopas.fi](https://hintaopas.fi/) offers "Hintavahti".
 
 ---
 
@@ -153,7 +153,7 @@ If all the user needs is notification via email when product price drops below t
 
 ---
 
-AI Has not been used for this deliverable at all.
+AI has not been used for this deliverable at all.
 
 ---
 
@@ -165,5 +165,6 @@ AI Has not been used for this deliverable at all.
 | Main concepts | Olli Puhakka | 1.5 h |
 | API Consumers | Olli Puhakka | 0.5 h |
 | Related Work: Price2Spy + non-API | Olli Puhakka | 1.7 h |
+| Editing | Miro Kakkonen | 0.5h |
 ||||
 
