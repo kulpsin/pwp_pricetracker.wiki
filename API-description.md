@@ -141,7 +141,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 The API utilizes CRUD methodology by prefixing endpoints with words "delete", "get", "insert" and "update" (exception: automatch-url endpoints). The used HTTP methods are not consistent with this: some read operations are implemented using POST request with body containing the parameters, instead of utilizing path or query parameters with a GET request. For example, `POST /get-urls` requires JSON body with `id`, `idMode` and `searchMode` parameters. Also `/update-product` and `/update-url` endpoints use POST request instead of PUT/PATCH.
 
-The [API Reference Guide](https://www.price2spy.com/api/documentation/api-reference-guide.html) presents n usage scenario where external client uses `POST /insert-product` and `POST /insert-url` endpoints to trigger the monitoring of the price changes. The client can then use `POST /get-current-pricing-data` endpoint to fetch up-to-date pricing information. It is recommended to store the relevant values from the responses on the client-side and run the `POST /get-current-pricing-data` periodically in order to limit the traffic between application and the Web API. The API has a hard 4 request per second rate limit. The Product's have targetPrice and costPrice attributes, but it is unclear if the user can configure some automation trigger with these or if they need to implement it on the client-side.
+The [API Reference Guide](https://www.price2spy.com/api/documentation/api-reference-guide.html) presents a usage scenario where external client uses `POST /insert-product` and `POST /insert-url` endpoints to trigger the monitoring of the price changes. The client can then use `POST /get-current-pricing-data` endpoint to fetch up-to-date pricing information. It is recommended to store the relevant values from the responses on the client-side and run the `POST /get-current-pricing-data` periodically in order to limit the traffic between application and the Web API. The API has a hard 4 request per second rate limit. The Product's have targetPrice and costPrice attributes, but it is unclear if the user can configure some automation trigger with these or if they need to implement it on the client-side.
 
 ### Finnish non-API alternatives
 
@@ -166,5 +166,6 @@ AI has not been used for this deliverable at all.
 | API Consumers | Olli Puhakka | 0.5 h |
 | Related Work: Price2Spy + non-API | Olli Puhakka | 1.7 h |
 | Editing | Miro Kakkonen | 0.5h |
+| Review | Jeremias Nevalainen | 0.3h |
 ||||
 
