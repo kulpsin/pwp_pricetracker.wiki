@@ -100,7 +100,7 @@ This represents a product the user wants to track. Each product belongs to <stro
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|positive integer|identifier for the product|unique| primary key|
 |user_id|int|must reference an existing user|identification of product owner|-|foreign key| 
-|product|string(128)|not null|name of the product|-|-|
+|name|string(128)|not null|name of the product|-|-|
 |url|string(512)|not null|source of the product|-|-|
 |notes|string(512)|-|optional notes about the product|not required|-|
 |active|boolean|true or false|indicates if the product is tracked|default=true|-|
@@ -116,7 +116,7 @@ This model represents a product's price at a specific time, enabling tracking pr
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|positive integer|identifier of the price entry|unique|primary key|
 |product_id|int|must reference an existing product|identifies the product the price belongs to|-|foreign key| 
-|price|float|must be a valid price, not null|recorded price of the product|-|-|
+|value|float|must be a valid price, not null|recorded price of the product|-|-|
 |timestamp|datetime|not null|time when the price was recorded|-|-|
 
 ---
