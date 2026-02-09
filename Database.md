@@ -180,5 +180,6 @@ AI has not been used in this deliverable at all.
 | Review | Olli Puhakka | 0.5h |
 | Flask project template | Olli Puhakka | 1.0h |
 | README.md instructions | Olli Puhakka | 0.1h |
+| Review | Jeremias Nevalainen| 0.5h |
 | Initial Ideation | Everyone | 1.0h |
 ||||
