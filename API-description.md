@@ -167,5 +167,5 @@ AI has not been used for this deliverable at all.
 | Related Work: Price2Spy + non-API | Olli Puhakka | 1.7 h |
 | Editing | Miro Kakkonen | 0.5h |
 | Review | Jeremias Nevalainen | 0.3h |
-||||
+|Review| Nadira Tasnim| 0.3h |
 
