@@ -125,6 +125,8 @@ The following diagram is a visual representation of the database that shows the 
 
 <img width="1345" height="362" alt="Screenshot 2026-02-09 175049" src="https://github.com/user-attachments/assets/1c028bee-09b8-4ebc-b373-355b3ca73348" />
 
+Deletions work as follows: deleting a single price point has no effect on anything else. Deleting a product deletes all the price points associated with that product and deleting a user deletes all the products associated with the user along with all their price points.
+
 ---
 
 ## Database implementation
