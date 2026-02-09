@@ -175,7 +175,7 @@ AI has not been used in this deliverable at all.
 | Database Implementation ||| 
 | Wiki Documentation | Nadira Tasnim | 1.5h | 
 | Relations Diagram | Nadira Tasnim | 0.5h | 
-| Review | Olli Puhakka | 0.25h |
+| Review | Olli Puhakka | 0.5h |
 | Flask project template | Olli Puhakka | 1.0h |
 | README.md instructions | Olli Puhakka | 0.1h |
 ||||
