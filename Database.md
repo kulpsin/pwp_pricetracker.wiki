@@ -79,7 +79,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 The database for the Universal Price Tracker API allows users to register products and stores price information of each product from 3rd party web stores. The database follows a relational structure between users, products, and price history. It consists of three models: <strong>User</strong>, <strong>Product</strong>, and <strong>Price</strong>.
 
-1. User
+<strong>1. User</strong>
 
 This model represents a user of the application. One user can create and track <strong>multiple</strong> products.
 
@@ -87,41 +87,41 @@ This model represents a user of the application. One user can create and track <
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|positive integer|identification of the user|unique| primary key|
-|email|string(128)|must be unique, not null|email address of the user|unique, required|-| 
-|password|string(128)|not null|password|required|-|
+|email|string(128)|must be unique, not null|email address of the user|unique|-| 
+|password|string(128)|not null|password|-|-|
 
 ---
 
-2. Product
+<strong>2. Product</strong>
 
-This represents a product the user wants to track. Each product belongs to one user and can have multiple associated prices.
+This represents a product the user wants to track. Each product belongs to <strong>one</strong> user and can have <strong>multiple</strong> associated prices.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|positive integer|identifier for the product|unique| primary key|
-|user_id|int|must reference an existing user|identification of product owner||foreign key| 
+|user_id|int|must reference an existing user|identification of product owner|-|foreign key| 
 |product|string(128)|not null|name of the product|-|-|
-|url|string(512)|not null|source of the product||-|
+|url|string(512)|not null|source of the product|-|-|
 |notes|string(512)|-|optional notes about the product|not required|-|
 |active|boolean|true or false|indicates if the product is tracked|default=true|-|
 
 ---
 
 
-3. Price
+<strong>3. Price</strong>
 
 This model represents a product's price at a specific time, enabling tracking price changes historically.
-
----
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|positive integer|identifier of the price entry|unique|primary key|
 |product_id|int|must reference an existing product|identifies the product the price belongs to|unique|foreign key| 
-|price|float|must be a valid price|recorded price of the product|required|-|
+|price|float|must be a valid price, not null|recorded price of the product|-|-|
 |timestamp|datetime|not null|time when the price was recorded|-|-|
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+---
+
+The following diagram is a visual representation of the database that shows the relations between each model.
 
 <img width="1345" height="362" alt="Screenshot 2026-02-09 175049" src="https://github.com/user-attachments/assets/1c028bee-09b8-4ebc-b373-355b3ca73348" />
 
