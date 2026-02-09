@@ -115,7 +115,7 @@ This model represents a product's price at a specific time, enabling tracking pr
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|positive integer|identifier of the price entry|unique|primary key|
-|product_id|int|must reference an existing product|identifies the product the price belongs to|unique|foreign key| 
+|product_id|int|must reference an existing product|identifies the product the price belongs to|-|foreign key| 
 |price|float|must be a valid price, not null|recorded price of the product|-|-|
 |timestamp|datetime|not null|time when the price was recorded|-|-|
 
