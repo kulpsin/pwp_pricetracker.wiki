@@ -165,15 +165,15 @@ The following diagram is a visual representation of the database that shows the 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+AI has not been used in this deliverable at all.
 
 ---
 
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+| Database Implementation ||| 
+| Wiki Documentation | Nadira Tasnim | 1.5h | 
+| Relations Diagram | Nadira Tasnim | 0.5h | 
 |||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||  
