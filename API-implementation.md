@@ -247,8 +247,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | App layout | Olli Puhakka | 1.0h |
-||||
-||||
+| DB Test | Olli Puhakka | 2.0h|
+| Pylint fixes | Olli Puhakka | 2.0h |
 ||||
 
 
