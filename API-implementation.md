@@ -246,9 +246,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+| App layout | Olli Puhakka | 1.0h |
+||||
+||||
+||||
 
 
