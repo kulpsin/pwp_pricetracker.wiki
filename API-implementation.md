@@ -249,12 +249,13 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | App layout | Olli Puhakka | 1.0h |
-| DB Test | Olli Puhakka | 2.0h|
-| Pylint fixes | Olli Puhakka | 2.0h |
+| Tests: DB | Olli Puhakka | 2.0h|
+| Tests: Resources | Olli Puhakka | 3.0h |
+| Pylint fixes | Olli Puhakka | 2.5h |
 | Product resource implementation | Jeremias Nevalainen |  |
-| Code review | Olli Puhakka | 0.5h |
 | Product URL converter | Olli Puhakka | 0.5h |
-| Resource Test | Olli Puhakka | 1.0h |
+| Authentication | Olli Puhakka | 2.0h |
+| Authorization | Olli Puhakka | 1.0h |
+| Code review | Olli Puhakka | 1.0h |
 ||||
-
 
