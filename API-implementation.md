@@ -54,10 +54,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|  Resource name      | Resource url | Resource description | Supported Methods    | Implemented |
+|:-------------------:|:------------:|:--------------------:|:--------------------:|:-----------:|
+| User                | /api/users/  |                      |                      |             |
+| ProductCollection   | /api/products/ |                    | GET, POST            | Yes         |
+| ProductItem         | /api/products/{product}/ |          | GET, PUT, DELETE     | Yes         |
+| PriceCollection     | /api/products/{product}/prices/ |   | GET, POST            |             |
 
 ---
 
@@ -180,7 +182,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+URL converters are utilized to convert product identifier (`id`) to database object.
 
 ---
 
@@ -249,6 +251,10 @@ Explain your authentication scheme here. Describe the authentication requirement
 | App layout | Olli Puhakka | 1.0h |
 | DB Test | Olli Puhakka | 2.0h|
 | Pylint fixes | Olli Puhakka | 2.0h |
+| Product resource implementation | Jeremias Nevalainen |  |
+| Code review | Olli Puhakka | 0.5h |
+| Product URL converter | Olli Puhakka | 0.5h |
+| Resource Test | Olli Puhakka | 1.0h |
 ||||
 
 
