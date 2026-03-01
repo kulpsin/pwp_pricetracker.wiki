@@ -250,12 +250,13 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 | App layout | Olli Puhakka | 1.0h |
 | Tests: DB | Olli Puhakka | 2.0h|
-| Tests: Resources | Olli Puhakka | 3.0h |
+| Tests: Cli | Olli Puhakka | 2.0h|
+| Tests: Resources | Olli Puhakka | 6.0h |
 | Pylint fixes | Olli Puhakka | 2.5h |
 | Product resource implementation | Jeremias Nevalainen |  |
-| Product URL converter | Olli Puhakka | 0.5h |
+| URL converter (Product, User) | Olli Puhakka | 1.5h |
 | Authentication | Olli Puhakka | 2.0h |
 | Authorization | Olli Puhakka | 1.0h |
-| Code review | Olli Puhakka | 1.0h |
+| Code review | Olli Puhakka | 1.2h |
 ||||
 
