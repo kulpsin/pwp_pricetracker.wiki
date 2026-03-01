@@ -248,15 +248,16 @@ Explain your authentication scheme here. Describe the authentication requirement
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| App layout | Olli Puhakka | 1.0h |
-| Tests: DB | Olli Puhakka | 2.0h|
-| Tests: Cli | Olli Puhakka | 2.0h|
-| Tests: Resources | Olli Puhakka | 6.0h |
-| Pylint fixes | Olli Puhakka | 2.5h |
-| Product resource implementation | Jeremias Nevalainen |  |
-| URL converter (Product, User) | Olli Puhakka | 1.5h |
+| App layout | Olli Puhakka | 1.5h |
 | Authentication | Olli Puhakka | 2.0h |
 | Authorization | Olli Puhakka | 1.0h |
-| Code review | Olli Puhakka | 1.2h |
+| Tests: DB | Olli Puhakka | 2.0h|
+| Tests: Cli | Olli Puhakka | 2.0h|
+| Tests: Resources | Olli Puhakka | 12.0h |
+| Pylint fixes | Olli Puhakka | 2.7h |
+| Product resource implementation | Jeremias Nevalainen |  |
+| URL converter (Product, User) | Olli Puhakka | 1.7h |
+| Location headers | Olli Puhakka | 0.5h |
+| Code review | Olli Puhakka | 2.5h |
 ||||
 
