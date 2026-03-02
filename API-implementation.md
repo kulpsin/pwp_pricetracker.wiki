@@ -281,6 +281,7 @@ The code was written in VS Code and GitHub Copilot was used for debugging as wel
 
 Olli: I have used locally installed Qwen3.5-35B-A3B-UD-Q5_K_XL model running on Llama.cpp to help with error debugging
 tasks. It's a bit hit and miss, I think I need to play with model parameters more to get more useful output.
+
 ---
 
 # Resources allocation
