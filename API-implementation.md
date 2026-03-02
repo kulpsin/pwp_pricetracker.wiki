@@ -54,12 +54,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name      | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------:|:------------:|:--------------------:|:--------------------:|:-----------:|
-| User                | /api/users/  |                      |                      |             |
-| ProductCollection   | /api/products/ |                    | GET, POST            | Yes         |
-| ProductItem         | /api/products/{product}/ |          | GET, PUT, DELETE     | Yes         |
-| PriceCollection     | /api/products/{product}/prices/ |   | GET, POST            |             |
+|  Resource name      | Resource url                             | Resource description       | Supported Methods    | Implemented |
+|:-------------------:|:----------------------------------------:|:--------------------------:|:--------------------:|:-----------:|
+| UserCollection      | /api/users/                              | List of all users          | GET, POST            | Yes         |
+| UserItem            | /api/users/{user}                        | Individual user            | GET, PUT, DELETE     | Yes         |
+| ProductCollection   | /api/products/                           | List of all products       | GET, POST            | Yes         |
+| ProductItem         | /api/products/{product}/ |               | Individual product         | GET, PUT, DELETE     | Yes         |
+| PriceCollection     | /api/products/{product}/prices/ |        | Price history of product   | GET, POST            | Yes         |
+| PriceItem           | /api/products/{product}/prices/{price}   | Individual price datapoint | GET, DELETE          | Yes         |
 
 ---
 
