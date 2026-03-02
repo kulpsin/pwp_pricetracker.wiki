@@ -155,7 +155,13 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 ---
 
-:pencil2: *Write your text here*
+*Addressability*: Every resource in the API has a unique URI that identifies it.
+
+*Uniform interface*: The API uses standard HTTP methods consistently across resources: GET for retrieving data (e.g. `GET /api/products/`), POST for creating new resources (e.g. `POST /api/products`), PUT for updating existing resources (e.g. `PUT /api/products/{product}/`) and DELETE for deleting them (e.g. `DELETE /api/products/{product}`). Responses also use standard status codes.
+
+*Statelessness*: Aside from authentication, the server maintains no client information between requests and each request is independent.
+
+**Connectedness**: The API includes links in responses to guide clients to related resources. For example, when a new product is added with a POST request, the returned header includes the location of the newly created resource (e.g. `/api/product/new-product-1`).
 
 ---
 
