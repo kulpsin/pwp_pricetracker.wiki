@@ -267,5 +267,6 @@ Explain your authentication scheme here. Describe the authentication requirement
 | URL converter (Product, User) | Olli Puhakka | 1.7h |
 | Location headers | Olli Puhakka | 0.5h |
 | Code review | Olli Puhakka | 2.5h |
+| User resource implementation | Nadira Tasnim | 1.5h |
 ||||
 
