@@ -273,5 +273,9 @@ The code was written in VS Code and GitHub Copilot was used for debugging as wel
 | Location headers | Olli Puhakka | 0.5h |
 | Code review | Olli Puhakka | 2.5h |
 | User resource implementation | Nadira Tasnim | 1.5h |
+| Price resource implementation | Miro Kakkonen | 2.0h |
+| Code review & debugging | Miro Kakkonen | 2.5h |
+| Manual API testing | Miro Kakkonen | 1.5h |
+| Documentation | Miro Kakkonen 2.5h |
 ||||
 
