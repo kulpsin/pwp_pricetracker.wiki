@@ -288,20 +288,22 @@ tasks. It's a bit hit and miss, I think I need to play with model parameters mor
 |:------: |:----------:|:----------------:|
 | App layout | Olli Puhakka | 1.5h |
 | Authentication | Olli Puhakka | 2.0h |
-| Authorization | Olli Puhakka | 1.0h |
+| Authorization | Olli Puhakka | 2.0h |
 | Tests: DB | Olli Puhakka | 2.0h|
 | Tests: Cli | Olli Puhakka | 2.0h|
 | Tests: Resources | Olli Puhakka | 12.0h |
 | Pylint fixes | Olli Puhakka | 2.7h |
 | Product resource implementation | Jeremias Nevalainen | 2.5h |
 | Human-readable unique ID for products | Jeremias Nevalainen | 1.0h |
-| URL converter (Product, User) | Olli Puhakka | 1.7h |
-| Location headers | Olli Puhakka | 0.5h |
+| URL converter (Product, User, Price) | Olli Puhakka | 2.2h |
+| Location headers | Olli Puhakka | 1.0h |
 | Code review | Olli Puhakka | 2.5h |
 | User resource implementation | Nadira Tasnim | 1.5h |
 | Price resource implementation | Miro Kakkonen | 2.0h |
 | Code review & debugging | Miro Kakkonen | 2.5h |
 | Manual API testing | Miro Kakkonen | 1.5h |
 | Documentation | Miro Kakkonen | 2.5h |
+| Documentation | Olli Puhakka | 0.5h |
+| Bugfixing | Olli Puhakka | 4h |
 ||||
 
