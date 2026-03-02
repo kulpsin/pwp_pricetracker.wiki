@@ -134,7 +134,8 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+
+Testing has helped especially the authentication and the authorization development. And running tests every now and then helps to spot bugs sooner than later (regression testing).
 
 ---
 
@@ -228,7 +229,10 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+Caching was implemented for all Product and Price related GET endpoints. Cache duration is 60 seconds everything
+else but GET .../price/{timestamp}/ which has 3600. The 3600 was chosen because Price resource should be pretty
+much immutable, so it is not important to check changes for that. 60 seconds feels like ok default for other
+endpoints.
 
 ---
 
@@ -245,7 +249,27 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+|  Resource name      | Resource url                             | Authentication shcema               | Implemented |
+|:-------------------:|:----------------------------------------:|:-----------------------------------:|:-----------:|
+| UserCollection      | /api/users/                              | GET=admin, POST=no,                 | Yes         |
+| UserItem            | /api/users/{user}                        | GET=owner, PUT=owner, DELETE=owner  | Yes         |
+| ProductCollection   | /api/products/                           | GET=no, POST=auth                   | Yes         |
+| ProductItem         | /api/products/{product}/                 | GET=no, PUT=owner, DELETE=owner     | Yes         |
+| PriceCollection     | /api/products/{product}/prices/          | GET=no, POST=worker                 | Partially   |
+| PriceItem           | /api/products/{product}/prices/{price}   | GET=no, DELETE=worker               | Partially   |
+
+Anyone can create user, only admins can get user listing. User can modify or delete themselves. Product and price
+information is public, no auth on GET. Product posting requires authentication and modifying or deleting product
+requires user to be the owner. Posting prices will require worker-status, but currently it is enough that the user
+is authenticated, adding worker requirement when we are experimenting with workers.
+
+An Apikey is automatically generated and distributed on user creation via 'X-Api-Key' header, which user must store.
+There is no way for user to generate another key currently. Admin: when CLI tool add-admin-user is used, it prints the
+admin-api key. Worker: add-worker-key CLI tool can be used to generate Apikey with worker=True status.
+
+All Apikeys are generated serverside and only hash is stored. Currently hashlib.pbkdf2_hmac function is used to generate
+the hash using sha256 algorithm with around 100.000 iterations. Hashing is being done automatically via setter function,
+so there should not be possibility to store bare key by accident.
 
 ---
 
@@ -255,6 +279,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 The code was written in VS Code and GitHub Copilot was used for debugging as well as the occasional line autocomplete.
 
+Olli: I have used locally installed Qwen3.5-35B-A3B-UD-Q5_K_XL model running on Llama.cpp to help with error debugging
+tasks. It's a bit hit and miss, I think I need to play with model parameters more to get more useful output.
 ---
 
 # Resources allocation
