@@ -207,7 +207,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: Schema validation 
+:pencil2: Schema validation is used for all resources. All fields are checked to be of appropriate type and format and required fields are marked as such.
 
 ---
 
