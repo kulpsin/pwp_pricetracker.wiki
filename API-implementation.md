@@ -184,7 +184,13 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-URL converters are utilized to convert product identifier (`id`) to database object.
+URL converters are utilized for all the URL parameters:
+
+- `{product:product}`: `hruid` <-> `Product` object
+- `{price:price}`: `timestamp` <-> `Price` object
+- `{user:user}`: `uuid` <-> `User` object
+
+This is the simplest way to convert URL parameters to their corresponding database objects. The trade-off is that it adds an extra layer of abstraction, which can make debugging more difficult if something goes wrong with the conversion. However, it also makes the code cleaner and more maintainable, as it centralizes the conversion logic in one place (the converter classes) rather than scattering it throughout the codebase.
 
 ---
 
@@ -201,7 +207,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Schema validation 
 
 ---
 
