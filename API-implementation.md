@@ -59,8 +59,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 | UserCollection      | /api/users/                              | List of all users          | GET, POST            | Yes         |
 | UserItem            | /api/users/{user}                        | Individual user            | GET, PUT, DELETE     | Yes         |
 | ProductCollection   | /api/products/                           | List of all products       | GET, POST            | Yes         |
-| ProductItem         | /api/products/{product}/ |               | Individual product         | GET, PUT, DELETE     | Yes         |
-| PriceCollection     | /api/products/{product}/prices/ |        | Price history of product   | GET, POST            | Yes         |
+| ProductItem         | /api/products/{product}/                 | Individual product         | GET, PUT, DELETE     | Yes         |
+| PriceCollection     | /api/products/{product}/prices/          | Price history of product   | GET, POST            | Yes         |
 | PriceItem           | /api/products/{product}/prices/{price}   | Individual price datapoint | GET, DELETE          | Yes         |
 
 ---
