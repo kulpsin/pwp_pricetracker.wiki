@@ -269,7 +269,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 | Tests: Cli | Olli Puhakka | 2.0h|
 | Tests: Resources | Olli Puhakka | 12.0h |
 | Pylint fixes | Olli Puhakka | 2.7h |
-| Product resource implementation | Jeremias Nevalainen |  |
+| Product resource implementation | Jeremias Nevalainen | 2.5h |
+| Human-readable unique ID for products | Jeremias Nevalainen | 1.0h |
 | URL converter (Product, User) | Olli Puhakka | 1.7h |
 | Location headers | Olli Puhakka | 0.5h |
 | Code review | Olli Puhakka | 2.5h |
