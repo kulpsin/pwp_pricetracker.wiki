@@ -165,6 +165,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | OpenAPI docs | Olli Puhakka | 6.0h |
-|||| 
-|||| 
+|OpenAPI| Jeremias Nevalainen | 6.0h | 
+| Docker Init | Jeremias Nevalainen | 5.0h | 
 |||| 
