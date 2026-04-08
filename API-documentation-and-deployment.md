@@ -65,7 +65,31 @@ For all resources you must cover:
 
 </details>
 
+Resource : Price
+Methods : POST , GET, DELETE
+Headers : 
+   - Request : Authorization, Content-Type
+   - Response : Content-Type, Location
+Media type : application/json
+Request example:
+
+
+Resource : User
+Methods : POST , GET, DELETE, PUT
+Headers : 
+   - Request : Authorization, Content-Type
+   - Response : Content-Type, Location
+Media type : application/json
+
+Resource : Product
+Methods : POST , GET, DELETE, PUT
+Headers : 
+   - Request : Authorization, Content-Type
+   - Response : Content-Type, Location
+Media type : application/json
+
 ---
+
 
 
 :pencil2: <em>Put the link to your API documentation here</em>
