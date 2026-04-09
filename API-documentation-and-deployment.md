@@ -119,7 +119,8 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-:pencil2: *Add your diagram here*
+<img width="1421" height="890" alt="image" src="https://github.com/user-attachments/assets/c5d95a67-a231-4858-8482-e15d7c6d41ac" />
+
 
 ---
 
@@ -191,4 +192,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 | OpenAPI docs | Olli Puhakka | 6.0h |
 |OpenAPI| Jeremias Nevalainen | 6.0h | 
 | Docker Init | Jeremias Nevalainen | 5.0h | 
+| Cloud deployment | Miro Kakkonen | 6.0h |
+| OpenAPI proofreading | Miro Kakkonen | 1.0h |
 |||| 
