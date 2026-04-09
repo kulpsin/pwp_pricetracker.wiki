@@ -119,7 +119,7 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-<img width="1421" height="890" alt="image" src="https://github.com/user-attachments/assets/c5d95a67-a231-4858-8482-e15d7c6d41ac" />
+<img width="1259" height="789" alt="image" src="https://github.com/user-attachments/assets/06889aab-d5bb-40d6-8b38-3ffc0e6a60be" />
 
 
 ---
