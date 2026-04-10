@@ -90,10 +90,7 @@ Media type : application/json
 
 ---
 
-
-
-:pencil2: <em>Put the link to your API documentation here</em>
-
+[Pricetracker API documentation](https://pwp.puhakka.dev/apidocs/)
 
 ---
 
@@ -140,7 +137,11 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+- **nginx**: Reverse proxy. Handles TLS/SSL and proxies the traffic to the application container.
+- **Let's Encrypt + certbot**: Certbot handles the creation and renewal of SSL/TLS certificate from Let's Encrypt.
+- **Docker**: The application is running in a Docker container. Docker Compose is utilized for easier commands.
+- **gunicorn**: Python WSGI server: serves the Flask application.
+- **Flask**: The application framework.
 
 ---
 
@@ -194,4 +195,5 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 | Docker Init | Jeremias Nevalainen | 5.0h | 
 | Cloud deployment | Miro Kakkonen | 6.0h |
 | OpenAPI proofreading | Miro Kakkonen | 1.0h |
+| Docker deployment testing | Olli Puhakka | 2.0h |
 |||| 
