@@ -140,7 +140,7 @@ List all components you are using and a description of the role and functionalit
 - **Azure/Hetzner Cloud**: Ubuntu cloud instance and DNS.
 - **nginx**: Reverse proxy. Handles TLS/SSL and proxies the traffic to the application container.
 - **Let's Encrypt + certbot**: Certbot handles the creation and renewal of SSL/TLS certificate from Let's Encrypt.
-- **Docker**: The application is running in a Docker container. Docker Compose is utilized for easier commands.
+- **Docker**: The application is running in a Docker container. Docker Compose is utilized for easier commands. Automatically restarts the container if it crashes or if the system is rebooted.
 - **Alpine**: The OS running in the container. Lighter than Ubuntu.
 - **gunicorn**: Python WSGI server: serves the Flask application.
 - **Flask**: The application framework.
