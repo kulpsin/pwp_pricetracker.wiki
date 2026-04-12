@@ -66,27 +66,293 @@ For all resources you must cover:
 </details>
 
 Resource : Price
-Methods : POST , GET, DELETE
-Headers : 
-   - Request : Authorization, Content-Type
-   - Response : Content-Type, Location
-Media type : application/json
-Request example:
+Methods:
+GET /products/{product}/prices
+POST /products/{product}/prices
+GET /products/{product}/prices/{timestamp}
+DELETE /products/{product}/prices/{timestamp}
+where product is HRUID of the product and timestamp is ISO 8601 timestamp
+
+Request headers:
+	Authorization (POST, DELETE)
+	Content-Type (POST)
+Response headers:
+	Content-Type
+	Location (POST)
+
+Media type:
+	application/json
+	Data is represented as JSON objects
+	Timestamps use ISO 8601 format
+	Price is a numeric value
+
+Request example (POST):
+{
+"price": 4.9,
+"timestamp": "2020-03-14T15:32:52"
+}
+
+Response examples (GET, POST):
+GET /products/{product}/prices
+Get full price history
+[
+{
+"price": 0.72,
+"timestamp": "2020-03-14T15:32:52"
+},
+{
+"price": 4.9,
+"timestamp": "2020-03-15T10:10:10"
+}
+]
+GET /products/{product}/prices/{timestamp}
+Get single price snapshot
+{
+"price": 4.9,
+"timestamp": "2020-03-14T15:32:52"
+}
+POST /products/{product}/prices
+Creates a new price snapshot
+Status: 201 Created
+Location: /products/teddy-bear-1/prices/2020-03-14T15:32:52 (No response body)
+DELETE /products/{product}/prices/{timestamp}
+Status: 204 (No response body)
+
+Errors:
+All responses (including errors) use Content-Type: application/json
+
+400 Bad request:
+{
+  "error": "Bad Request",
+  "message": "timestamp is required"
+}
+
+401 Unauthorized
+{
+  "error": "Unauthorized",
+  "message": "Authentication required"
+}
+404 Not Found
+{
+  "error": "Not Found",
+  "message": "Product or price not found"
+}
+409 Conflict
+{
+  "error": "Conflict",
+  "message": "Price entry error"
+}
+415 Unsupported Media Type
+{
+  "error": "Unsupported Media Type",
+  "message": "Request content type must be JSON"
+}
+
+
 
 
 Resource : User
-Methods : POST , GET, DELETE, PUT
-Headers : 
-   - Request : Authorization, Content-Type
-   - Response : Content-Type, Location
-Media type : application/json
+Methods:
+GET /users
+POST /users
+GET /users/{user}
+PUT /users/{user}
+DELETE /users/{user}
+where user is UUID
+
+Request headers:
+	Authorization (GET all users, GET single, PUT, DELETE)
+Content-Type (POST, PUT)
+Response headers:
+	Content-Type
+	Location (POST)
+	X-Api-Key (POST)
+
+Media type:
+	application/json
+	Data is represented as JSON objects
+	User identifiers are UUID strings
+
+Request example (POST):
+POST /users
+Create a new user
+{
+  "email": "user@example.com",
+  "name": "John Doe"
+}
+PUT /users/{user}
+Update user details
+{
+  "email": "newemail@example.com",
+  "name": "John Doe"
+}
+Response examples (GET, POST):
+GET /users 
+[
+{
+"uuid": "123e4567-e89b-12d3-a456-426614174000",
+"email": "user@example.com",
+"name": "John Doe"
+},
+{
+"uuid": "123e4567-e98b-22d3-a456-42661422200",
+"email": "user2@example.com",
+"name": "John Moe"
+}
+]
+GET /users/{user}
+Get single user
+{
+  "uuid": "123e4567-e89b-12d3-a456-426614174000",
+  "email": "user@example.com",
+  "name": "John Doe"
+}
+POST /users
+Creates a new user
+Status: 201 Created
+Location: /users/123e4567-e89b-12d3-a456-426614174000 
+X-Api-Key: generated-api-key-value (No response body)
+DELETE /users/{user} 
+Status: 204 (No response body)
+PUT /users/{user}
+Status: 204 (No response body)
+
+Errors:
+All responses (including errors) use Content-Type: application/json
+
+400 Bad request:
+{
+  "error": "Bad Request",
+  "message” : "Invalid user data"
+}
+
+401 Unauthorized
+{
+  "error": "Unauthorized",
+  "message": "Authentication required"
+}
+403 Forbidden
+{
+  "error": "Forbidden",
+  "message": "Admin privileges required"
+}
+404 Not Found
+{
+  "error": "Not Found",
+  "message": "User not found"
+}
+409 Conflict
+{
+  "error": "Conflict",
+  "message": "Email already exists"
+}
+415 Unsupported Media Type
+{
+  "error": "Unsupported Media Type",
+  "message": "Request content type must be JSON"
+}
+
 
 Resource : Product
-Methods : POST , GET, DELETE, PUT
-Headers : 
-   - Request : Authorization, Content-Type
-   - Response : Content-Type, Location
-Media type : application/json
+Methods:
+GET /products
+POST /products
+GET /products/{product}
+PUT /products/{product}
+DELETE /products/{product}
+where product is HRUID of the product
+
+Request headers:
+	Authorization (POST, PUT, DELETE) 
+Content-Type (POST, PUT)
+Response headers:
+	Content-Type
+	Location (POST)
+
+Media type:
+	application/json
+	Data is represented as JSON objects
+	Product identifiers are HRUID strings
+
+Request example (POST):
+POST /products
+Create a new product
+{
+  "name": "Teddy Bear",
+  "description": "Soft toy",
+  "price": 19.99
+}
+PUT /products/{product}
+Update existing product
+{
+  "name": "Teddy Bear",
+  "description": "Soft toy",
+  "price": 29.99
+}
+Response examples (GET, POST):
+GET /products
+[
+{
+"name": "Teddy Bear",
+"description": "Soft toy",
+"price": 19.99,
+"hruid": "teddy-bear-1"
+},
+{
+"name": "Teddy Bear Pro",
+"description": "Premium toy",
+"price": 39.99,
+"hruid": "teddy-bear-2"
+}
+]
+GET /products/{product}
+Get single product
+{
+  "name": "Teddy Bear",
+  "description": "Soft toy",
+  "price": 19.99,
+  "hruid": "teddy-bear-1"
+}
+POST /products
+Creates a new product
+Status: 201 Created
+Location: /products/teddy-bear-1 (No response body)
+DELETE /products/{product} 
+Status: 204 (No response body)
+PUT /products/{product}
+Status: 204 (No response body)
+
+Errors:
+All responses (including errors) use Content-Type: application/json
+
+400 Bad request:
+{
+  "error": "Bad Request",
+  "message” : "Invalid product data"
+}
+
+401 Unauthorized
+{
+  "error": "Unauthorized",
+  "message": "Authentication required"
+}
+404 Not Found
+{
+  "error": "Not Found",
+  "message": "Product not found"
+}
+409 Conflict
+{
+  "error": "Conflict",
+  "message": "Product already exists"
+}
+415 Unsupported Media Type
+{
+  "error": "Unsupported Media Type",
+  "message": "Request content type must be JSON"
+}
+
+
 
 ---
 
