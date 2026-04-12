@@ -87,15 +87,15 @@ Media type:
 	Price is a numeric value
 
 Request example (POST):
-{
+```{
 "price": 4.9,
 "timestamp": "2020-03-14T15:32:52"
 }
-
+```
 Response examples (GET, POST):
 GET /products/{product}/prices
 Get full price history
-[
+```[
 {
 "price": 0.72,
 "timestamp": "2020-03-14T15:32:52"
@@ -105,12 +105,14 @@ Get full price history
 "timestamp": "2020-03-15T10:10:10"
 }
 ]
+```
 GET /products/{product}/prices/{timestamp}
 Get single price snapshot
-{
+```{
 "price": 4.9,
 "timestamp": "2020-03-14T15:32:52"
 }
+```
 POST /products/{product}/prices
 Creates a new price snapshot
 Status: 201 Created
@@ -122,31 +124,35 @@ Errors:
 All responses (including errors) use Content-Type: application/json
 
 400 Bad request:
-{
+```{
   "error": "Bad Request",
   "message": "timestamp is required"
 }
-
+```
 401 Unauthorized
-{
+```{
   "error": "Unauthorized",
   "message": "Authentication required"
 }
+```
 404 Not Found
-{
+```{
   "error": "Not Found",
   "message": "Product or price not found"
 }
+```
 409 Conflict
-{
+```{
   "error": "Conflict",
   "message": "Price entry error"
 }
+```
 415 Unsupported Media Type
-{
+```{
   "error": "Unsupported Media Type",
   "message": "Request content type must be JSON"
 }
+```
 
 
 
@@ -176,19 +182,19 @@ Media type:
 Request example (POST):
 POST /users
 Create a new user
-{
+```{
   "email": "user@example.com",
   "name": "John Doe"
-}
+}```
 PUT /users/{user}
 Update user details
-{
+```{
   "email": "newemail@example.com",
   "name": "John Doe"
-}
+}```
 Response examples (GET, POST):
 GET /users 
-[
+```[
 {
 "uuid": "123e4567-e89b-12d3-a456-426614174000",
 "email": "user@example.com",
@@ -199,14 +205,14 @@ GET /users
 "email": "user2@example.com",
 "name": "John Moe"
 }
-]
+]```
 GET /users/{user}
 Get single user
-{
+```{
   "uuid": "123e4567-e89b-12d3-a456-426614174000",
   "email": "user@example.com",
   "name": "John Doe"
-}
+}```
 POST /users
 Creates a new user
 Status: 201 Created
@@ -221,36 +227,36 @@ Errors:
 All responses (including errors) use Content-Type: application/json
 
 400 Bad request:
-{
+```{
   "error": "Bad Request",
   "message” : "Invalid user data"
-}
+}```
 
 401 Unauthorized
-{
+```{
   "error": "Unauthorized",
   "message": "Authentication required"
-}
+}```
 403 Forbidden
-{
+```{
   "error": "Forbidden",
   "message": "Admin privileges required"
-}
+}```
 404 Not Found
-{
+```{
   "error": "Not Found",
   "message": "User not found"
-}
+}```
 409 Conflict
-{
+```{
   "error": "Conflict",
   "message": "Email already exists"
-}
+}```
 415 Unsupported Media Type
-{
+```{
   "error": "Unsupported Media Type",
   "message": "Request content type must be JSON"
-}
+}```
 
 
 Resource : Product
@@ -277,21 +283,21 @@ Media type:
 Request example (POST):
 POST /products
 Create a new product
-{
+```{
   "name": "Teddy Bear",
   "description": "Soft toy",
   "price": 19.99
-}
+}```
 PUT /products/{product}
 Update existing product
-{
+```{
   "name": "Teddy Bear",
   "description": "Soft toy",
   "price": 29.99
-}
+}```
 Response examples (GET, POST):
 GET /products
-[
+```[
 {
 "name": "Teddy Bear",
 "description": "Soft toy",
@@ -304,15 +310,15 @@ GET /products
 "price": 39.99,
 "hruid": "teddy-bear-2"
 }
-]
+]```
 GET /products/{product}
 Get single product
-{
+```{
   "name": "Teddy Bear",
   "description": "Soft toy",
   "price": 19.99,
   "hruid": "teddy-bear-1"
-}
+}```
 POST /products
 Creates a new product
 Status: 201 Created
@@ -326,31 +332,31 @@ Errors:
 All responses (including errors) use Content-Type: application/json
 
 400 Bad request:
-{
+```{
   "error": "Bad Request",
   "message” : "Invalid product data"
-}
+}```
 
 401 Unauthorized
-{
+```{
   "error": "Unauthorized",
   "message": "Authentication required"
-}
+}```
 404 Not Found
-{
+```{
   "error": "Not Found",
   "message": "Product not found"
-}
+}```
 409 Conflict
-{
+```{
   "error": "Conflict",
   "message": "Product already exists"
-}
+}```
 415 Unsupported Media Type
-{
+```{
   "error": "Unsupported Media Type",
   "message": "Request content type must be JSON"
-}
+}```
 
 
 
