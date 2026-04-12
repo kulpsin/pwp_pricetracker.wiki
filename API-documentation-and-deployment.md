@@ -185,13 +185,15 @@ Create a new user
 ```{
   "email": "user@example.com",
   "name": "John Doe"
-}```
+}
+```
 PUT /users/{user}
 Update user details
 ```{
   "email": "newemail@example.com",
   "name": "John Doe"
-}```
+}
+```
 Response examples (GET, POST):
 GET /users 
 ```[
@@ -205,14 +207,16 @@ GET /users
 "email": "user2@example.com",
 "name": "John Moe"
 }
-]```
+]
+```
 GET /users/{user}
 Get single user
 ```{
   "uuid": "123e4567-e89b-12d3-a456-426614174000",
   "email": "user@example.com",
   "name": "John Doe"
-}```
+}
+```
 POST /users
 Creates a new user
 Status: 201 Created
@@ -230,33 +234,39 @@ All responses (including errors) use Content-Type: application/json
 ```{
   "error": "Bad Request",
   "message” : "Invalid user data"
-}```
+}
+```
 
 401 Unauthorized
 ```{
   "error": "Unauthorized",
   "message": "Authentication required"
-}```
+}
+```
 403 Forbidden
 ```{
   "error": "Forbidden",
   "message": "Admin privileges required"
-}```
+}
+```
 404 Not Found
 ```{
   "error": "Not Found",
   "message": "User not found"
-}```
+}
+```
 409 Conflict
 ```{
   "error": "Conflict",
   "message": "Email already exists"
-}```
+}
+```
 415 Unsupported Media Type
 ```{
   "error": "Unsupported Media Type",
   "message": "Request content type must be JSON"
-}```
+}
+```
 
 
 Resource : Product
@@ -287,14 +297,16 @@ Create a new product
   "name": "Teddy Bear",
   "description": "Soft toy",
   "price": 19.99
-}```
+}
+```
 PUT /products/{product}
 Update existing product
 ```{
   "name": "Teddy Bear",
   "description": "Soft toy",
   "price": 29.99
-}```
+}
+```
 Response examples (GET, POST):
 GET /products
 ```[
@@ -310,7 +322,8 @@ GET /products
 "price": 39.99,
 "hruid": "teddy-bear-2"
 }
-]```
+]
+```
 GET /products/{product}
 Get single product
 ```{
@@ -318,7 +331,8 @@ Get single product
   "description": "Soft toy",
   "price": 19.99,
   "hruid": "teddy-bear-1"
-}```
+}
+```
 POST /products
 Creates a new product
 Status: 201 Created
@@ -335,28 +349,33 @@ All responses (including errors) use Content-Type: application/json
 ```{
   "error": "Bad Request",
   "message” : "Invalid product data"
-}```
+}
+```
 
 401 Unauthorized
 ```{
   "error": "Unauthorized",
   "message": "Authentication required"
-}```
+}
+```
 404 Not Found
 ```{
   "error": "Not Found",
   "message": "Product not found"
-}```
+}
+```
 409 Conflict
 ```{
   "error": "Conflict",
   "message": "Product already exists"
-}```
+}
+```
 415 Unsupported Media Type
 ```{
   "error": "Unsupported Media Type",
   "message": "Request content type must be JSON"
-}```
+}
+```
 
 
 
