@@ -452,14 +452,14 @@ List all components you are using and a description of the role and functionalit
 </details>
 
 ---
-
-- **Azure/Hetzner Cloud**: Ubuntu cloud instance and DNS.
+- **Azure/Hetzner Cloud**: Ubuntu cloud instance and DNS. Alternatives : [AWS](https://aws.amazon.com/) and [GCP](https://cloud.google.com/)
 - **nginx**: Reverse proxy. Handles TLS/SSL and proxies the traffic to the application container. Alternatives : [Apache HTTP Server](https://httpd.apache.org/) and [Traefik](https://doc.traefik.io/traefik/)
-- **Let's Encrypt + certbot**: Certbot handles the creation and renewal of SSL/TLS certificate from Let's Encrypt.
+- **Let's Encrypt + certbot**: Certbot handles the creation and renewal of SSL/TLS certificate from Let's Encrypt. Alternatives : [acme.sh](https://github.com/acmesh-official/acme.sh) and [ZeroSSL](https://zerossl.com/)
 - **Docker**: The application is running in a Docker container. Docker Compose is utilized for easier commands. Automatically restarts the container if it crashes or if the system is rebooted. Alternatives : [Podman](https://podman.io/) and [Virtual Machines](https://en.wikipedia.org/wiki/Virtual_machine)
-- **Alpine**: The OS running in the container. Lighter than Ubuntu.
-- **gunicorn**: Python WSGI server: serves the Flask application.
-- **Flask**: The application framework.
+- **Alpine**: The OS running in the container. Lighter than Ubuntu. Alternatives : [Debian](https://www.debian.org/) and [Ubuntu](https://ubuntu.com/)
+- **gunicorn**: Python WSGI server: serves the Flask application. Alternatives : [uWSGI](https://uwsgi-docs.readthedocs.io/) and [Waitress](https://docs.pylonsproject.org/projects/waitress/)
+- **Flask**: The application framework. Alternatives : [Django](https://www.djangoproject.com/) and [FastAPI](https://fastapi.tiangolo.com/)
+
 
 ---
 
