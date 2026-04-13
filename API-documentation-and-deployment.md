@@ -433,7 +433,7 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/0392b9bf-ead8-483f-8862-9b7cc3ef3870" />
+<img width="1080" height="720" alt="image" src="https://github.com/user-attachments/assets/82b1d031-4218-4854-aaab-725ba170226e" />
 
 ---
 
