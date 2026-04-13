@@ -502,6 +502,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ---
 
 Miro: Gemini was used for general debugging when console commands were failing.
+Jeremias: Gemini was used in debugging error messages when initializing Docker deployment.
 
 ---
 
@@ -514,4 +515,5 @@ Miro: Gemini was used for general debugging when console commands were failing.
 | Cloud deployment | Miro Kakkonen | 6.0h |
 | OpenAPI proofreading | Miro Kakkonen | 1.0h |
 | Docker deployment testing | Olli Puhakka | 2.0h |
+| Documentation| Jeremias Nevalainen | 3.0h |
 |||| 
