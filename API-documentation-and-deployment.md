@@ -501,19 +501,21 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 ---
 
-Miro: Gemini was used for general debugging when console commands were failing.
-Jeremias: Gemini was used in debugging error messages when initializing Docker deployment.
+**Miro**: Gemini was used for general debugging when console commands were failing.\
+**Jeremias**: Gemini was used in debugging error messages when initializing Docker deployment.\
+**Olli**: No AI was used at this time.
 
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| OpenAPI docs | Olli Puhakka | 6.0h |
+| OpenAPI docs | Olli Puhakka | 6.5h |
 |OpenAPI| Jeremias Nevalainen | 6.0h | 
 | Docker Init | Jeremias Nevalainen | 5.0h | 
 | Cloud deployment | Miro Kakkonen | 6.0h |
 | OpenAPI proofreading | Miro Kakkonen | 1.0h |
 | Docker deployment testing | Olli Puhakka | 2.0h |
 | Documentation| Jeremias Nevalainen | 3.0h |
+| Readme changes | Olli Puhakka  | 0.5h |
 |||| 
