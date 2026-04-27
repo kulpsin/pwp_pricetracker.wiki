@@ -178,7 +178,9 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+The auxiliary service is a way for automatically retrieving the latest prices of products based on their URLs with the help of AI models. You can choose to use either OpenRouter for cloud-based requests or Ollama for local models, as well as either vision-language models (VLMs) or language models (LM).
+
+If using a VLM, a screenshot of the web page containing the product is first retrieved with the help of Playwright. This image is then sent to a VLM whose job it is to output the price if one is visible in the image. If using an LM, this information is instead extracted from filtered HTML content extracted from the same source. If no price is found,
 
 ---
 
@@ -241,15 +243,15 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+Miro: Gemini 3.1 Pro was used for generating certain functions in the auxiliary service related to extracting screenshots and HTML from a provided URL. GitHub Copilot was used for coding autocompletions as well as generating code documentation.
 
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Main implementation of auxiliary service|Miro Kakkonen|13h| 
+|Client testing|Miro Kakkonen|1h| 
 |||| 
 |||| 
 |||| 
