@@ -180,9 +180,9 @@ You must provide a description of the service. You must clarify which are the go
 
 The auxiliary service is a way for automatically retrieving the latest prices of products based on their URLs with the help of AI models. You can choose to use either OpenRouter for cloud-based requests or Ollama for local models, as well as either vision-language models (VLMs) or language models (LM).
 
-If using a VLM, a screenshot of the web page containing the product is first retrieved with the help of Playwright. This image is then sent to a VLM whose job it is to output the price if one is visible in the image. If using an LM, this information is instead extracted from filtered HTML content extracted from the same source.
+If using a VLM, a screenshot of the web page containing the product is first retrieved with the help of Playwright. This image is then sent to a VLM whose job it is to output the price if one is visible in the image. If using an LM, this information is instead extracted from filtered HTML content extracted from the same source. If successful, the new price is appended to the list of prices related to that product with the current timestamp.
 
-If successful, the new price is appended to the list of prices related to that product with the current timestamp.
+[...]
 
 ---
 
