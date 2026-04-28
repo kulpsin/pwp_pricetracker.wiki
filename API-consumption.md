@@ -59,7 +59,8 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+
+The client application can be used to add products, custom price data and queue LLM/VLM powered price check. The products are mapped to the owner of the api key used. The application displays the price data as table and as graph.js diagram. The added products are visible for all users.
 
 ---
 
@@ -79,8 +80,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
-
-:pencil2: *Draw your diagram here including a discussion of use cases*
+![Use Case diagram](images/use_case_diagram.drawio.svg)
 
 ---
 
@@ -101,7 +101,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+Client layout was not designed beforehand.
 
 ---
 
@@ -154,7 +154,22 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+### User creation page
+
+![GUI layout - Auth](images/gui_auth.png)
+
+### Guest layout - All products
+
+![GUI layout - Guest](images/gui_guest.png)
+
+### My products
+
+![GUI layout - My Products](images/gui_my_products.png)
+
+### A product page
+
+![GUI layout - Product](images/gui_product.png)
+
 
 ---
 
@@ -247,6 +262,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 Miro: Gemini 3.1 Pro was used for generating certain functions in the auxiliary service related to extracting screenshots and HTML from a provided URL. GitHub Copilot was used for coding autocompletions as well as generating code documentation.
 
+**Olli**: [OpenCode CLI](https://opencode.ai/docs/cli/) + [Qwen3.6-35B-A3B-Q6\_K\_XL](https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF) was used for writing client code.
+
 ---
 
 # Resources allocation
@@ -254,6 +271,6 @@ Miro: Gemini 3.1 Pro was used for generating certain functions in the auxiliary 
 |:------: |:----------:|:----------------:|
 |Main implementation of auxiliary service|Miro Kakkonen|13h| 
 |Client testing|Miro Kakkonen|1h| 
-|||| 
-|||| 
-|||| 
+| Client implementation | Olli Puhakka | 20h |
+| Moving auxiliary service to separate container | Olli Puhakka | 4h |
+||||
