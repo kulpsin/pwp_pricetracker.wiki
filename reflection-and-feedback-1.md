@@ -45,9 +45,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 ## Student name
 ---
 
-
-
-:pencil2: *Write the name of the student that wrote this section*
+Miro Kakkonen
 
 ---
 ## Future Work
@@ -65,9 +63,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
-:pencil2: *Write here your text*
+The updating of prices could be turned into an automated process that runs once or twice a day in the background so the user doesn't have to do this manually. A notification mechanism could also be implemented to e.g. send an email to the user whenever one of their products' prices goes down.
 
 ---
 
@@ -86,8 +82,9 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+I don't know if there's anything I would have done differently in terms of the project itself. As the course progressed I learned new things about REST APIs and got to implement them in a pretty logical order without the new stuff overriding the old.
 
-:pencil2: *Write here your text*
+In terms of project management there are things that could have been done better. More in the next section.
 
 ---
 
@@ -108,7 +105,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+There weren't really any technical difficulties – everything that comes to mind is related to the project management. There wasn't a clear leader within the group so taking initiative and opting in for tasks was required for progress to be made, and this seemed... difficult for some. The skill levels of the members were also very different, which made this issue worse. A more coordinated system with clear responsibilities and strict deadlines could have been implemented, and more care could be taken in team formation to ensure a better match in terms of members' experience levels.
 
 ---
 
@@ -128,7 +125,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Overall the course was quite good. I like the freedom of the project combined with the exercises that guarantee a basic level of understanding about the relevant topics. The workload, however, could be more evenly distributed throughout the course instead of some exercises / project deadlines being way heavier than others.
 
 ---
 
