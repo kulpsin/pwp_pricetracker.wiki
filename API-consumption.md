@@ -274,4 +274,6 @@ Miro: Gemini 3.1 Pro was used for generating certain functions in the auxiliary 
 | Client implementation | Olli Puhakka | 20h |
 | Moving auxiliary service to separate container | Olli Puhakka | 4h |
 | Documentation | Olli Puhakka | 2h |
-||||
+| Auxiliary call from client | Jeremias Nevalainen| 5h |
+| Client testing | Jeremias Nevalainen | 1.5h|
+| Aux testing| Jeremias Nevalainen | 1h |
