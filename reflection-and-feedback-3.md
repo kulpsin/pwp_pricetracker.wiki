@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: *Jeremias Nevalainen*
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Prices could send users notifications when changed if user has subscribed those. Client UI could be more user friendly to make it easier to navigate.*
 
 ---
 
@@ -87,7 +87,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: *I would've started working on tasks earlier as most of the work was done on last week before the deadlines. I also would be more active in task distribution and would divide the tasks more clearly. I also would take more difficult tasks to learn more.*
 
 ---
 
@@ -108,7 +108,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: *Main difficulties for me were unclear task distributions and time management. On the technical side hardest / most confusing parts for me were authentication and making the app accessible outside.*
 
 ---
 
@@ -128,7 +128,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: *I think course was easy to follow by doing the personal exercises and after that implementing the knowledge accuired from those exercise into the project work.*
 
 ---
 
