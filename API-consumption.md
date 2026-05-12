@@ -265,6 +265,18 @@ Provide a diagram that shows how the service communicates with other parts in th
 Miro: Gemini 3.1 Pro was used for generating certain functions in the auxiliary service related to extracting screenshots and HTML from a provided URL. GitHub Copilot was used for coding autocompletions as well as generating code documentation.
 
 **Olli**: [OpenCode CLI](https://opencode.ai/docs/cli/) + [Qwen3.6-35B-A3B-Q6\_K\_XL](https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF) was used for writing client code.
+The OpenCode is basically an open source coding agent harness and I used the terminal user interface ([TUI](https://opencode.ai/docs/tui/)) directly.
+The OpenCode was sandboxed with a simple [devcontainer](https://github.com/devcontainers/cli)-setup in order to control network and filesystem access.
+The basic workflow for each iteration was following:
+1. I'll describe what I want to accomplish next and ask the agent to generate a concise plan for that.
+2. I'll inspect the plan and instruct the agent to modify it until I'm happy with the plan.
+3. allow the agent to make changes to the codebase and run shell commands in the sandboxed environment.
+4. I'll inspect the code generated, run tests (if any exists), build docker image and start the container for smoke testing the changes.
+    1. If any issues arise on smoke testing, write an issue report including tracebacks and other error messages and give it to the agent. Often the issue is so minor that it's easier to fix it myself.
+5. If the changes seem to be working fine, I ask the agent to generate a suitable commit message. I always push the changes to the github myself.
+
+For the client implementation I executed approximately 20 iterations total if I remember correctly.
+
 
 ---
 
