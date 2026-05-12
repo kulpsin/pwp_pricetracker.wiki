@@ -62,6 +62,8 @@ You must provide a description of the application. You must clarify which are th
 
 The client application can be used to add products, custom price data and queue LLM/VLM powered price check. The products are mapped to the owner of the api key used. The application displays the price data as table and as graph.js diagram. The added products are visible for all users.
 
+The main goal for the client is to allow streamlined way to use the API's main functionality: price tracking.
+
 ---
 
 ### Functional requirements
@@ -101,7 +103,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-Client layout was not designed beforehand.
+Client layout was not designed beforehand. Basic idea was that there will be two lists of products: own products and all products, and the user can go to product specific view where they could see price history data, like a graph.
 
 ---
 
@@ -121,7 +123,7 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 
-:pencil2: *Add your diagrams here*
+![Screen workflow diagram](images/screen_workflow.drawio.svg)
 
 ## Client implementation
 
