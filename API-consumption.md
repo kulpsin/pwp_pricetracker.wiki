@@ -197,7 +197,7 @@ The auxiliary service is a way for automatically retrieving the latest prices of
 
 If using a VLM, a screenshot of the web page containing the product is first retrieved with the help of Playwright. This image is then sent to a VLM whose job it is to output the price if one is visible in the image. If using an LM, this information is instead extracted from filtered HTML content extracted from the same source. If successful, the new price is appended to the list of prices related to that product with the current timestamp.
 
-[...]
+The service operates by continuously polling the REST API for pending price update jobs. It uses a dedicated worker API key to authenticate and claim the oldest available task. Once the AI model finishes processing the webpage and extracts the price, the worker sends a request back to the API to mark the job as completed and record the new price value (or log an error message if the extraction failed). This architecture ensures that the heavy AI inference happens completely in the background without blocking the main API server or client interface.
 
 ---
 
