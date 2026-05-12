@@ -75,7 +75,7 @@ Immediate improvements that comes to mind:
 - Client: Remove ability to set prices for regular users.
 - Client: mobile friendly layout.
 - Client: disable/gray out the buttons which the user is not authorized to use, i.e. not owned products' Delete and Enqueue buttons.
-
+- DB: Add support for PostgreSQL.
 ---
 
 ## Lessons learnt
